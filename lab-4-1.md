@@ -1,7 +1,2 @@
-How to create pools
-go into DHCP server and fill out the pools with the information from your subnet
-Working with serverPool?
-Assigning ip helper addresses
-ip helper-address "IP" is useful to tell the router where to send the information to
-Any issues you encountered
-none
+* Include any notes on using Packet Tracer: the simulation helps for problem solving
+* Identify any issues you ran into and how you resolved- including commands to review configuration and status: simulation mode help me find problems I was encountering. Also when IP address-helper command make sure you are on a VLAN configuration
